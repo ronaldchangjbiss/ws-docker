@@ -1,0 +1,17 @@
+src/.DS_Store
+src/main/.DS_Store
+.DS_Store
+
+target
+
+.vscode
+
+.classpath
+.project
+.settings
+
+mongo_data
+mysql_data
+oracle_data*
+postgres_data
+
